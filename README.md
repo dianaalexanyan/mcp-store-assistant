@@ -1,8 +1,8 @@
-![Ask your store's data. Revenue and gross profit for three products](docs/banner-store-assistant.png)
+![Store assistant: an MCP server that gives Claude safe, read-only answers about a store. Sales and profit for three products](docs/banner-store-assistant.png)
 
 # Store assistant: an MCP server for Claude
 
-[![tests](https://github.com/dianaalexanyan/mcp-store-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/dianaalexanyan/mcp-store-assistant/actions/workflows/tests.yml) ![Python](docs/badges/python-0a6b4d.svg) ![Claude](docs/badges/claude-0a6b4d.svg) ![MCP](docs/badges/mcp-0a6b4d.svg) ![SQLite](docs/badges/sqlite-0a6b4d.svg) ![pytest](docs/badges/pytest-0a6b4d.svg)
+[![tests](https://github.com/dianaalexanyan/mcp-store-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/dianaalexanyan/mcp-store-assistant/actions/workflows/tests.yml) ![Python](docs/badges/python-59636e.svg) ![Claude](docs/badges/claude-59636e.svg) ![MCP](docs/badges/mcp-59636e.svg) ![SQLite](docs/badges/sqlite-59636e.svg) ![pytest](docs/badges/pytest-59636e.svg)
 
 Connects Claude to an online store's database, so people can ask questions in plain language instead of waiting for a report. Claude can read the numbers, but it can't change anything or see customer details.
 
@@ -39,8 +39,8 @@ flowchart LR
     D -->|no| F[Error with the reason]
     E -->|up to 200 rows| B
     F --> B
-    classDef step fill:#c9e6d5,stroke:#0a6b4d,color:#10302a,stroke-width:2px
-    classDef key fill:#0a6b4d,stroke:#0a6b4d,color:#ffffff
+    classDef step fill:#f5f6f7,stroke:#59636e,color:#1f2328,stroke-width:2px
+    classDef key fill:#1f2328,stroke:#8b949e,color:#ffffff
     class A,B,C,E,F step
     class D key
 ```
